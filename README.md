@@ -4,11 +4,17 @@
 
 ## Contents
 
-- [Libraries](#libraries)
-- [Toolkits](#toolkits)
-- [Applications](#applications)
-- [Databases](#databases)
-- [Resources](#resources)
+- [Awesome Homomorphic Encryption ](#awesome-homomorphic-encryption-)
+  - [Contents](#contents)
+  - [Libraries](#libraries)
+  - [Toolkits](#toolkits)
+  - [Applications](#applications)
+  - [Databases](#databases)
+  - [Resources](#resources)
+  - [Related awesome lists](#related-awesome-lists)
+  - [Contribute](#contribute)
+  - [Like this work?](#like-this-work)
+  - [License](#license)
 
 ## Libraries
 
@@ -87,6 +93,7 @@ Libraries that can be used to implement applications using (Fully) Homomorphic E
 - [Rosetta](https://github.com/LatticeX-Foundation/Rosetta) - A privacy-preserving framework based on TensorFlow.
 - [tf-encrypted](https://github.com/tf-encrypted/tf-encrypted) - Bridge between TensorFlow and the [Microsoft SEAL](#SEAL) library.
 - [Zama's Hugging Face spaces](https://huggingface.co/zama-fhe) - Demo apps showing the power of FHE for real-world use cases.
+- [Aegis](https://github.com/primus-labs/Aegis) - An open-source FHE compiler and runtime framework  based on MLIR that simplifies the use of Fully Homomorphic Encryption.
 
 ## Databases
 
